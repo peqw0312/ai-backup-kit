@@ -1,0 +1,6 @@
+name: "ai-backup-kit"
+title: "AI Backup Kit"
+description: "Inventory an AI assistant's portable state into a manifest so it can be rebuilt on another account or AI."
+category: "Work and knowledge"
+include_in_prompt: false
+version: "1.0.0"
